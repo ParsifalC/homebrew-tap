@@ -33,7 +33,14 @@ codex-flow
 
 | Formula | Description |
 | :--- | :--- |
+| [`agy-switcher`](Formula/agy-switcher.rb) | Pure-local CLI account switcher for Google Antigravity Desktop (zero network, non-revoking add, transactional rollback) |
 | [`codex-flow`](Formula/codex-flow.rb) | Intelligent, Efficient, Adaptive Multi-Agent Strategy Orchestration for Codex |
+
+Install `agy-switcher`:
+
+```bash
+brew install ParsifalC/tap/agy-switcher
+```
 
 ## Documentation & Upstream
 
