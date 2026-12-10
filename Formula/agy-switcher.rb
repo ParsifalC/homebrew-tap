@@ -1,17 +1,17 @@
 class AgySwitcher < Formula
   desc "Pure-local CLI account switcher for Google Antigravity Desktop"
   homepage "https://github.com/ParsifalC/agy-switcher"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/ParsifalC/agy-switcher/releases/download/v0.4.1/agy-switcher-macos-arm64.tar.gz"
-    sha256 "9057df3078a22db449613540d474c0349dfe997d282284e3b6bd541bf6cb8f8c"
+    url "https://github.com/ParsifalC/agy-switcher/releases/download/v0.4.2/agy-switcher-macos-arm64.tar.gz"
+    sha256 "5db0391e576b231e4a896ab195c476f4f79f2440d1cb4d769e8a94105a279b7b"
   else
-    url "https://github.com/ParsifalC/agy-switcher/releases/download/v0.4.1/agy-switcher-macos-x86_64.tar.gz"
-    sha256 "37d6d63b72e7602926699e0d7d8f209cbef55e0461a5eb35bd9bb687e6a4322a"
+    url "https://github.com/ParsifalC/agy-switcher/releases/download/v0.4.2/agy-switcher-macos-x86_64.tar.gz"
+    sha256 "61db354bc00aa31f2a248be92cd815ffd76086df1723ddba9a1a347a1d64417c"
   end
 
   def install
