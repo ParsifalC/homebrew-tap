@@ -1,7 +1,6 @@
 class AgySwitcher < Formula
   desc "Pure-local CLI account switcher for Google Antigravity Desktop"
   homepage "https://github.com/ParsifalC/agy-switcher"
-  version "0.4.3"
   license "MIT"
 
   depends_on :macos
